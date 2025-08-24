@@ -1,6 +1,6 @@
 # Twitch-DVR player
 
-`twitch-dvr` is a Chrome extension that replaces the built-in Twitch player with a custom player that supports DVR: that is, you can seek to any point in the current broadcast and jump back to live at any time. Note that `twitch-dvr` does not replace the VOD player, nor the frontpage player. The user can switch between the DVR player and the default Twitch player at any time.
+`twitch-dvr` is a Chrome extension (Manifest V3) that replaces the built-in Twitch player with a custom player that supports DVR: that is, you can seek to any point in the current broadcast and jump back to live at any time. Note that `twitch-dvr` does not replace the VOD player, nor the frontpage player. The user can switch between the DVR player and the default Twitch player at any time.
 
 `twitch-dvr` is written in vanilla Javascript 😱.
 
